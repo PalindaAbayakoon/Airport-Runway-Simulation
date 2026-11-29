@@ -1,0 +1,19 @@
+# Visual Studio
+.vs/
+Debug/
+Release/
+x64/
+*.vcxproj.user
+Airport_Runway/Airport_Runway/
+*.obj
+*.pdb
+*.ilk
+*.tlog
+
+# Office lock files
+~$*
+
+# Local backups and scratch files
+Airport_Runway_backup_midreview/
+Airport_Runway/Gemini code.txt
+__pycache__/

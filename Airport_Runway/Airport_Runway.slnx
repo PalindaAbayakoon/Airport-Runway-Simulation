@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="Airport_Runway.vcxproj" Id="2c978857-3918-482c-ab68-6ab3e31da853" />
+</Solution>
