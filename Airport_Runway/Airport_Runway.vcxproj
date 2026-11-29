@@ -146,19 +146,31 @@
   </ItemDefinitionGroup>
   <ItemGroup>
     <ClCompile Include="airplane.cpp" />
+    <ClCompile Include="aircraft.cpp" />
+    <ClCompile Include="buildings.cpp" />
+    <ClCompile Include="camera.cpp" />
+    <ClCompile Include="collision.cpp" />
     <ClCompile Include="environment.cpp" />
     <ClCompile Include="globals.cpp" />
+    <ClCompile Include="hud.cpp" />
     <ClCompile Include="main.cpp" />
     <ClCompile Include="structures.cpp" />
     <ClCompile Include="textures.cpp" />
+    <ClCompile Include="vehicles.cpp" />
   </ItemGroup>
   <ItemGroup>
     <ClInclude Include="airplane.h" />
+    <ClInclude Include="aircraft.h" />
+    <ClInclude Include="buildings.h" />
+    <ClInclude Include="camera.h" />
+    <ClInclude Include="collision.h" />
     <ClInclude Include="environment.h" />
     <ClInclude Include="globals.h" />
-    <ClInclude Include="main.h" />
+    <ClInclude Include="hud.h" />
+    <ClInclude Include="layout.h" />
     <ClInclude Include="structures.h" />
     <ClInclude Include="textures.h" />
+    <ClInclude Include="vehicles.h" />
   </ItemGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
   <ImportGroup Label="ExtensionTargets">

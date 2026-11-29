@@ -1,23 +1,31 @@
 #include "globals.h"
+#include <cstring>
 
-// Camera initial values (UPDATE THESE VALUES)
-float camX = 0.0f;       // Horizontal position (Left/Right)
-float camY = 20.0f;      // Height (Up/Down)
-float camZ = -160.0f;    // Distance along the depth axis (Forward/Backward)
-float camYaw = 180.0f;   // Horizontal rotation (0 = looking North, 180 = looking South)
-float camPitch = 0.0f; // Vertical tilt angle (-90 = straight down, 0 = level horizon)
+// Camera initial values (south of the runway, looking north along it)
+float camX = 30.0f;       // Horizontal position (Left/Right)
+float camY = 25.0f;       // Height (Up/Down)
+float camZ = -230.0f;     // Distance along the depth axis
+float camYaw = -10.0f;    // 0 = looking towards +Z (North)
+float camPitch = -8.0f;   // Vertical tilt angle (-90 = straight down, 0 = level horizon)
+int   cameraMode = 1;
 
-// Airplane initial values
-float planeX = 0.0f, planeY = 2.5f, planeZ = -100.0f;
-float planePitch = 0.0f;
-float propellerAngle = 0.0f;
-bool isPropellerSpinning = false;
-bool isTakingOff = false;
+// Interactive Toggles
 bool areHeadlightsOn = false;
+bool isNightMode = false;
+int  debugDrawMode = 0;
+bool showHelp = true;
 
-// Signal Tower Antenna initial angle
+// Animation values
 float antennaAngle = 0.0f;
+float beaconAngle = 0.0f;
+float animTime = 0.0f;
 
-//night version
-bool isNightMode = false; 
-GLuint wingTextureID = 0;
+int windowWidth = 1280, windowHeight = 768;
+
+char statusMessage[128] = "Welcome! Select a plane with F1-F4, then press T (takeoff) or L (landing).";
+float statusTimer = 6.0f;
+
+void setStatusMessage(const char* text) {
+    strncpy_s(statusMessage, sizeof(statusMessage), text, _TRUNCATE);
+    statusTimer = 5.0f;
+}
